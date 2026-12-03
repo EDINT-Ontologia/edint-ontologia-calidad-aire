@@ -32,6 +32,7 @@
                                      rdfs:label "EDINT Environmental Sensors Ontology, Air Quality Case"@en ,
                                                 "Ontología EDINT de Sensores Medioambientales, caso Calidad del Aire"@es ;
                                      owl:versionInfo "0.2.2" ;
+                                     owl:priorVersion <https://github.com/EDINT-Ontologia/edint-ontologia-calidad-aire/releases/tag/v0.2.1> ;
                                      <https://schema.org/codeRepository> <https://github.com/EDINT-Ontologia/edint-ontologia-calidad-aire> ;
                                      <https://schema.org/funding> "Espacio de Datos para las Infraestructuras Urbanas Inteligentes (EDINT)" ;
                                      <https://w3id.org/widoco/vocab#jsonldSerialization> "ontology.jsonld" ;

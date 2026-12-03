@@ -37,6 +37,7 @@ _:genid6 <http://xmlns.com/foaf/0.1/homepage> <https://www.femp.es/> .
 <https://edint.es/def/calidad-aire> <http://www.w3.org/2000/01/rdf-schema#label> "EDINT Environmental Sensors Ontology, Air Quality Case"@en .
 <https://edint.es/def/calidad-aire> <http://www.w3.org/2000/01/rdf-schema#label> "Ontología EDINT de Sensores Medioambientales, caso Calidad del Aire"@es .
 <https://edint.es/def/calidad-aire> <http://www.w3.org/2002/07/owl#versionInfo> "0.2.2" .
+<https://edint.es/def/calidad-aire> <http://www.w3.org/2002/07/owl#priorVersion> <https://github.com/EDINT-Ontologia/edint-ontologia-calidad-aire/releases/tag/v0.2.1> .
 <https://edint.es/def/calidad-aire> <https://schema.org/codeRepository> <https://github.com/EDINT-Ontologia/edint-ontologia-calidad-aire> .
 <https://edint.es/def/calidad-aire> <https://schema.org/funding> "Espacio de Datos para las Infraestructuras Urbanas Inteligentes (EDINT)" .
 <https://edint.es/def/calidad-aire> <https://w3id.org/widoco/vocab#jsonldSerialization> "ontology.jsonld" .
