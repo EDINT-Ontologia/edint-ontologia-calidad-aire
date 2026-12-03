@@ -2,7 +2,7 @@
 @prefix dc: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix : <> .
-<https://edint.es/def/calidad-aire/0.2.2> a prov:Entity;
+<https://edint.es/def/calidad-aire/0.2.3> a prov:Entity;
 	 dc:title "Ontología EDINT de Sensores Medioambientales, caso Calidad del Aire";
 	 prov:wasAttributedTo :agent0;
 	 prov:wasAttributedTo :agent1;
@@ -11,7 +11,7 @@
 	 prov:wasAttributedTo :agent4;
 	 prov:wasAttributedTo <https://github.com/dgarijo/Widoco/>,<http://www.essepuntato.it/lode/>;
 	 prov:specializationOf <https://edint.es/def/calidad-aire>;
-	 prov:wasRevisionOf <https://github.com/EDINT-Ontologia/edint-ontologia-calidad-aire/releases/tag/v0.2.1>;
+	 prov:wasRevisionOf <https://github.com/EDINT-Ontologia/edint-ontologia-calidad-aire/releases/tag/v0.2.2>;
 	 prov:wasGeneratedAt "2026-03-23";
 .
 :agent0 a prov:Agent; foaf:name "Daniel Doña".

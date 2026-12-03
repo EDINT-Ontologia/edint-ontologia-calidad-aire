@@ -12,15 +12,15 @@
      xmlns:widoco="https://w3id.org/widoco/vocab#">
 
     <owl:Ontology rdf:about="https://edint.es/def/calidad-aire">
-        <owl:versionIRI rdf:resource="https://edint.es/def/calidad-aire/0.2.2"/>
+        <owl:versionIRI rdf:resource="https://edint.es/def/calidad-aire/0.2.3"/>
         <owl:imports rdf:resource="https://edint.es/def/medio-ambiente#"/>
-        <owl:versionInfo>0.2.2</owl:versionInfo>
-        <owl:priorVersion rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-calidad-aire/releases/tag/v0.2.1"/>
+        <owl:versionInfo>0.2.3</owl:versionInfo>
+        <owl:priorVersion rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-calidad-aire/releases/tag/v0.2.2"/>
         <rdfs:label xml:lang="en">EDINT Environmental Sensors Ontology, Air Quality Case</rdfs:label>
         <rdfs:label xml:lang="es">Ontología EDINT de Sensores Medioambientales, caso Calidad del Aire</rdfs:label>
         <dcterms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-03-23</dcterms:created>
-        <dcterms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-01</dcterms:issued>
-        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-10-06</dcterms:modified>
+        <dcterms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-03</dcterms:issued>
+        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-03</dcterms:modified>
         <dcterms:title xml:lang="en">EDINT Environmental Sensors Ontology, Air Quality Case</dcterms:title>
         <dcterms:title xml:lang="es">Ontología EDINT de Sensores Medioambientales, caso Calidad del Aire</dcterms:title>
         <dcterms:abstract xml:lang="en">Ontology for representing air quality data. It reuses the Environmental Sensors pattern to represent stations, sensors and air quality observations (NO2, O3, PM10, etc.).</dcterms:abstract>
@@ -53,8 +53,8 @@
             <foaf:homepage rdf:resource="https://www.femp.es/"/>
             <schema:affiliation>Federación Española de Municipios y Provincias</schema:affiliation>
         </dcterms:publisher>
-        <dcterms:bibliographicCitation xml:lang="es">Ontología EDINT de Sensores Medioambientales, caso Calidad del Aire. EDINT. Revisión: v0.2.2.</dcterms:bibliographicCitation>
-        <dcterms:bibliographicCitation xml:lang="en">EDINT Environmental Sensors Ontology, Air Quality Case. EDINT. Revision: v0.2.2.</dcterms:bibliographicCitation>
+        <dcterms:bibliographicCitation xml:lang="es">Ontología EDINT de Sensores Medioambientales, caso Calidad del Aire. EDINT. Revisión: v0.2.3.</dcterms:bibliographicCitation>
+        <dcterms:bibliographicCitation xml:lang="en">EDINT Environmental Sensors Ontology, Air Quality Case. EDINT. Revision: v0.2.3.</dcterms:bibliographicCitation>
         <schema:funding>Espacio de Datos para las Infraestructuras Urbanas Inteligentes (EDINT)</schema:funding>
         <schema:codeRepository rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-calidad-aire"/>
         <widoco:vocabularyLabel>
