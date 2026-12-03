@@ -13,7 +13,7 @@
      xmlns:terms="http://purl.org/dc/terms/"
      xmlns:vocab="https://w3id.org/widoco/vocab#"
      xmlns:schema="https://schema.org/"
-     xmlns:schema1="http://schema.org/">
+     xmlns:schema1="https://schema.org/">
     <owl:Ontology rdf:about="https://edint.es/def/calidad-aire">
         <owl:versionIRI rdf:resource="https://edint.es/def/calidad-aire/0.2.2"/>
         <owl:imports rdf:resource="https://edint.es/def/medio-ambiente#"/>
